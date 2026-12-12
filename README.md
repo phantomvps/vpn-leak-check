@@ -209,3 +209,7 @@ It helps by blocking traffic outside the tunnel, but you should still set a DNS 
 The official configuration splits by destination address, not by program. Per-app selection is available in the Android app.
 
 Web version: https://phantomvps.com/blog/vpn-kill-switch-and-split-tunnelling?ref=github
+
+---
+
+Text licensed under [CC BY 4.0](LICENSE). More guides: [phantomvps.com/blog](https://phantomvps.com/blog?ref=github) and [phantomvps.github.io](https://phantomvps.github.io/).
