@@ -213,3 +213,8 @@ Web version: https://phantomvps.com/blog/vpn-kill-switch-and-split-tunnelling?re
 ---
 
 Text licensed under [CC BY 4.0](LICENSE). More guides: [phantomvps.com/blog](https://phantomvps.com/blog?ref=github) and [phantomvps.github.io](https://phantomvps.github.io/).
+
+## Docs and mirrors
+
+- Docs: [WireGuard ready app docs](https://phantomvps.com/docs/app-wireguard?ref=github)
+- Primary repository: [GitHub](https://github.com/phantomvps/vpn-leak-check). Read-only mirror: [GitLab](https://gitlab.com/phantomvps/vpn-leak-check), synced daily. Please open issues and pull requests on GitHub.
